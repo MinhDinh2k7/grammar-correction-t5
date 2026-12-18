@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 torch
 transformers
 sentencepiece
@@ -7,3 +8,8 @@ scikit-learn
 pandas
 sacrebleu
 streamlit
+=======
+streamlit
+transformers
+torch
+>>>>>>> 1284bfdc32b03f7f842ec2f86747d7a719e6312a
